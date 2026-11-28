@@ -1,0 +1,117 @@
+site_name: IT Helpdesk Knowledge Base
+site_description: >-
+  Personal IT helpdesk reference for accounts, Windows, networking,
+  Microsoft 365, hardware, softphones, security, and Mac basics.
+site_author: Jean Noel Eyebe
+site_url: https://jeannoel-eyebe.github.io/helpdesk-knowledge-base/
+repo_url: https://github.com/Jeannoel-eyebe/helpdesk-knowledge-base
+repo_name: Jeannoel-eyebe/helpdesk-knowledge-base
+edit_uri: edit/main/docs/
+copyright: >-
+  Copyright &copy; 2026 Jean Noel Eyebe.
+  Licensed under CC BY 4.0.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Contributing: contributing.md
+  - Accounts and access:
+      - accounts-access/index.md
+      - Password reset: accounts-access/password-reset.md
+      - MFA enrollment: accounts-access/mfa-enrollment.md
+      - Account lockout: accounts-access/account-lockout.md
+      - Expired or rejected password: accounts-access/expired-password.md
+  - Windows:
+      - windows/index.md
+      - Slow PC: windows/slow-pc.md
+      - BSOD triage: windows/bsod-triage.md
+      - Windows Update failures: windows/windows-update-failures.md
+      - Printers: windows/printers.md
+      - Mapped drives: windows/mapped-drives.md
+      - Low disk space: windows/low-disk-space.md
+  - Networking:
+      - networking/index.md
+      - No internet: networking/no-internet.md
+      - Wi-Fi: networking/wifi.md
+      - VPN: networking/vpn.md
+      - DNS flush and name resolution: networking/dns-flush.md
+      - Captive portal: networking/captive-portal.md
+  - Email and Microsoft 365:
+      - email-office365/index.md
+      - Outlook profile rebuild: email-office365/outlook-profile-rebuild.md
+      - Mailbox full: email-office365/mailbox-full.md
+      - Teams audio: email-office365/teams-audio.md
+      - Outlook cached mode and OST files: email-office365/outlook-cached-mode.md
+  - Hardware:
+      - hardware/index.md
+      - Imaging checklist: hardware/imaging-checklist.md
+      - Peripherals: hardware/peripherals.md
+      - Docking stations and displays: hardware/docking-and-displays.md
+  - VoIP and softphones:
+      - voip-softphones/index.md
+      - Softphone setup: voip-softphones/softphone-setup.md
+      - Softphone audio: voip-softphones/softphone-audio.md
+      - Registration and call failures: voip-softphones/softphone-registration.md
+  - Security:
+      - security/index.md
+      - Phishing report handling: security/phishing-report-handling.md
+      - Suspected malware first response: security/suspected-malware-first-response.md
+      - Lost or stolen device: security/lost-device.md
+  - Mac basics:
+      - mac/index.md
+      - Mac basics: mac/mac-basics.md
+      - Mac network: mac/mac-network.md
+      - Keychain and saved passwords: mac/mac-keychain.md
+  - Templates:
+      - desk-templates/index.md
+      - Ticket notes: desk-templates/ticket-notes.md
+      - Escalation: desk-templates/escalation.md
+      - Customer communication: desk-templates/customer-communication.md
+      - New-hire IT checklist: desk-templates/new-hire-it-checklist.md
+      - Troubleshooting methodology: desk-templates/troubleshooting-methodology.md
+      - SLA and priority matrix: desk-templates/sla-priority-matrix.md

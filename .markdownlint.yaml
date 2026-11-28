@@ -1,0 +1,7 @@
+# Knowledge-base pages use wide tables and command lines.
+MD013: false
+
+# Article sections repeat names such as "Resolution" only at different levels.
+# Keep the sibling check so two headings at the same level still have to differ.
+MD024:
+  siblings_only: true
